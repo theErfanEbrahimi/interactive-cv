@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erfan Ebrahimi — Engineering Manager</title>
+  <meta name="description" content="Erfan Ebrahimi — Engineering Manager at Digikala, driving digital transformation across HR with technology, automation, data and AI." />
+  <meta property="og:title" content="Erfan Ebrahimi — Engineering Manager at Digikala" />
+  <meta property="og:description" content="Engineering leadership, digital HR, AI & automation. 9+ years building scalable systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <canvas id="confetti"></canvas>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="logo" aria-label="Home">EE<span class="blink">_</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#quest">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="badge-new" id="levelBadge">🎉 <b>Achievement unlocked:</b> Engineering Manager</div>
+          <p class="hello">HELLO, I'M</p>
+          <h1 class="name" id="heroName">
+            <span class="wave-letters" aria-label="Erfan Ebrahimi">Erfan Ebrahimi</span>
+          </h1>
+          <p class="role"><span class="mono">&gt;</span> <span id="typed"></span><span class="caret">|</span></p>
+          <p class="lead">
+            Engineering Manager at <b>Digikala</b>, driving digital transformation across HR —
+            bringing together technology, automation, data and AI to build a better employee experience.
+            9+ years of turning coffee into scalable systems.
+          </p>
+          <div class="cta">
+            <a href="#quest" class="btn primary">View Quest Log 🗺️</a>
+            <a href="#terminal" class="btn ghost">Open Terminal ⌨️</a>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/erfan-ebrahimi-162948186/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://github.com/theErfanEbrahimi" target="_blank" rel="noopener" aria-label="GitHub">gh</a>
+            <a href="https://twitter.com/ir_erf" target="_blank" rel="noopener" aria-label="X / Twitter">𝕏</a>
+            <a href="mailto:ce.erfanebrahimi@gmail.com" aria-label="Email">@</a>
+          </div>
+        </div>
+
+        <div class="hero-face-wrap">
+          <button class="face" id="face" aria-label="Poke Erfan's avatar">
+            <span class="eyes">
+              <span class="eye"><span class="pupil"></span></span>
+              <span class="eye"><span class="pupil"></span></span>
+            </span>
+            <span class="mouth" id="mouth"></span>
+            <span class="tie" aria-hidden="true"></span>
+          </button>
+          <div class="speech" id="speech">Poke me. I dare you. 👆</div>
+          <div class="orbit">
+            <span style="--i:0">⚛️</span><span style="--i:1">🐳</span><span style="--i:2">🤖</span>
+            <span style="--i:3">☕</span><span style="--i:4">🧠</span><span style="--i:5">📈</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats">
+      <div class="stat"><b data-count="9">0</b><span>+ years shipping</span></div>
+      <div class="stat"><b data-count="6">0</b><span>companies leveled up</span></div>
+      <div class="stat"><b data-count="6">0</b><span>flagship products</span></div>
+      <div class="stat"><b id="coffee">0</b><span>☕ coffees since you opened this page</span></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <h2 class="title"><span class="hash">#</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm an <b>Engineering Manager at Digikala</b> — Iran's largest e-commerce company — where I've recently
+            taken on broader responsibilities across engineering leadership, team development and technology-driven transformation.
+          </p>
+          <p>
+            My current mission: <mark>digital transformation across HR</mark>. I bring together technology, automation,
+            data and AI to build scalable solutions, streamline processes and create a genuinely better employee experience.
+          </p>
+          <p>
+            Before stepping into management I spent 8+ years as a full-stack engineer and tech lead — designing software
+            architectures, running DevOps pipelines, building APIs with Node.js, TypeScript and Fastify, and solving the
+            kind of problems that only show up at 3 AM in production.
+          </p>
+          <p class="quote">"Great software is both fast and readable — performance and clarity aren't a trade-off, they're a shared goal."</p>
+        </div>
+
+        <div class="code-card reveal" id="jsonCard">
+          <div class="code-head">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="mono">erfan.json</span>
+            <button class="mini-btn" id="moodBtn" title="Refresh mood">↻ mood</button>
+          </div>
+<pre class="mono"><code>{
+  <k>"name"</k>:       <s>"Erfan Ebrahimi"</s>,
+  <k>"role"</k>:       <s>"Engineering Manager"</s>,
+  <k>"company"</k>:    <s>"Digikala"</s>,
+  <k>"mission"</k>:    <s>"Digital HR Transformation"</s>,
+  <k>"location"</k>:   <s>"Tehran, Iran"</s>,
+  <k>"experience"</k>: <s>"9+ Years"</s>,
+  <k>"focus"</k>:      [
+    <s>"Engineering Leadership"</s>,
+    <s>"Team Development"</s>,
+    <s>"AI &amp; Automation"</s>,
+    <s>"Software Architecture"</s>
+  ],
+  <k>"mood"</k>:       <s id="mood">"☕ caffeinated"</s>,
+  <k>"available"</k>:  <n>true</n>
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUEST (EXPERIENCE) ============ -->
+    <section class="section" id="quest">
+      <h2 class="title"><span class="hash">#</span> Career Quest Log</h2>
+      <p class="sub">Every job is a level. Hover (or tap) a level to see the loot. 🎮</p>
+
+      <div class="xp reveal">
+        <div class="xp-label"><span>LVL 7 · Engineering Manager</span><span id="xpText">0 / 9000 XP</span></div>
+        <div class="xp-bar"><div class="xp-fill" id="xpFill"></div></div>
+      </div>
+
+      <ol class="timeline">
+        <li class="lvl current reveal">
+          <div class="lvl-dot">7</div>
+          <div class="lvl-card">
+            <div class="lvl-top">
+              <h3>Engineering Manager <span class="pill hot">NEW 🔥</span></h3>
+              <span class="when">2026 — Present</span>
+            </div>
+            <p class="where">Digikala · Tehran, Iran</p>
+            <p>Leading engineering for digital transformation across HR — combining technology, automation, data and AI to build scalable solutions, improve processes and create a better employee experience. Responsible for engineering leadership, team growth and technology strategy.</p>
+            <div class="tags"><span>Engineering Leadership</span><span>Team Development</span><span>Digital HR</span><span>AI</span><span>Automation</span><span>Data</span><span>Strategy</span></div>
+            <p class="loot">🏆 Loot: a bigger calendar, fewer commits, more 1:1s.</p>
+          </div>
+        </li>
+        <li class="lvl reveal">
+          <div class="lvl-dot">6</div>
+          <div class="lvl-card">
+            <div class="lvl-top"><h3>Tech Lead &amp; Senior Software Engineer</h3><span class="when">2022 — 2026</span></div>
+            <p class="where">Digikala · Tehran, Iran</p>
+            <p>Drove the full software lifecycle — design, development and deployment — while enabling team success through technical leadership and close collaboration with product stakeholders. Built Talent Club, Zigo and Masir.</p>
+            <div class="tags"><span>PHP</span><span>Node.js</span><span>TypeScript</span><span>Fastify</span><span>PostgreSQL</span><span>Docker</span><span>Kubernetes</span><span>Redis</span><span>MongoDB</span><span>OpenAI</span><span>Next.js</span></div>
+            <p class="loot">🏆 Loot: a RAG chatbot and a bus-route optimizer that saved real money.</p>
+          </div>
+        </li>
+        <li class="lvl reveal">
+          <div class="lvl-dot">5</div>
+          <div class="lvl-card">
+            <div class="lvl-top"><h3>Tech Lead</h3><span class="when">2021 — 2022</span></div>
+            <p class="where">T-Learning · Tehran, Iran</p>
+            <p>Responsible for system architecture, DevOps and SecOps, scalable system development and cross-team collaboration. Led teams, managed stakeholders and delivered robust engineering solutions.</p>
+            <div class="tags"><span>Team Management</span><span>Software Architecture</span><span>Distributed Systems</span><span>Microservices</span><span>SecOps</span><span>OWASP</span></div>
+            <p class="loot">🏆 Loot: first "lead" in the title. Imposter syndrome +10.</p>
+          </div>
+        </li>
+        <li class="lvl reveal">
+          <div class="lvl-dot">4</div>
+          <div class="lvl-card">
+            <div class="lvl-top"><h3>Senior Software Engineer</h3><span class="when">2020 — 2022</span></div>
+            <p class="where">Tritapp · Tehran, Iran</p>
+            <p>Delivered high-quality backend solutions, led DevOps and SecOps efforts, mentored junior engineers and jumped into frontend when needed.</p>
+            <div class="tags"><span>Node.js</span><span>MongoDB</span><span>Redis</span><span>Vue.js</span><span>ElasticSearch</span><span>Kibana</span><span>Linux</span></div>
+            <p class="loot">🏆 Loot: mentoring skill unlocked.</p>
+          </div>
+        </li>
+        <li class="lvl reveal">
+          <div class="lvl-dot">3</div>
+          <div class="lvl-card">
+            <div class="lvl-top"><h3>Software Engineer</h3><span class="when">2019 — 2020</span></div>
+            <p class="where">Doria · Tehran, Iran</p>
+            <p>Built and maintained multiple web applications for a fast-growing startup, working closely with product managers and designers.</p>
+            <div class="tags"><span>Node.js</span><span>MongoDB</span><span>Redis</span><span>Vue.js</span><span>PM2</span></div>
+            <p class="loot">🏆 Loot: learned what "move fast" really means.</p>
+          </div>
+        </li>
+        <li class="lvl reveal">
+          <div class="lvl-dot">2</div>
+          <div class="lvl-card">
+            <div class="lvl-top"><h3>Software Engineer</h3><span class="when">2017 — 2018</span></div>
+            <p class="where">Boomiro Company · Tehran, Iran</p>
+            <p>Worked on the frontend team building user interfaces and learning industry best practices from senior developers.</p>
+            <div class="tags"><span>JavaScript</span><span>Vue.js</span><span>HTML5</span><span>CSS3</span><span>Git</span></div>
+            <p class="loot">🏆 Loot: first <code>git push --force</code> (and first apology).</p>
+          </div>
+        </li>
+        <li class="lvl reveal">
+          <div class="lvl-dot">1</div>
+          <div class="lvl-card">
+            <div class="lvl-top"><h3>Hello, World!</h3><span class="when">~2016</span></div>
+            <p class="where">Somewhere with bad Wi-Fi</p>
+            <p>Wrote a first program. It worked. Nobody knows why. The journey began.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <h2 class="title"><span class="hash">#</span> Projects</h2>
+      <p class="sub">Tap a card to flip it. Some products that shipped (and survived production).</p>
+      <div class="filters" id="projFilters">
+        <button class="chip active" data-f="all">All</button>
+        <button class="chip" data-f="hr">Digital HR</button>
+        <button class="chip" data-f="ai">AI</button>
+        <button class="chip" data-f="scale">Scale</button>
+        <button class="chip" data-f="health">Health &amp; EdTech</button>
+      </div>
+      <div class="projects" id="projects-grid">
+        <article class="card" data-cat="scale" tabindex="0">
+          <div class="card-inner">
+            <div class="face-front"><span class="emoji">🛒</span><h3>Digikala</h3><p>Iran's largest e-commerce marketplace serving millions of users daily across web and mobile.</p><span class="flip-hint">tap to flip ↻</span></div>
+            <div class="face-back"><p>High-throughput backend services, microservices architecture and initiatives in performance, reliability and security.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>Redis</span><span>Kubernetes</span><span>Jenkins</span></div><a href="https://www.digikala.com/" target="_blank" rel="noopener" class="link">Visit ↗</a></div>
+          </div>
+        </article>
+        <article class="card" data-cat="hr" tabindex="0">
+          <div class="card-inner">
+            <div class="face-front"><span class="emoji">🧑‍💼</span><h3>Talent Club</h3><p>An enterprise HR super app bringing the full employee lifecycle into one platform.</p><span class="flip-hint">tap to flip ↻</span></div>
+            <div class="face-back"><p>Performance management, 360° evaluations, people analytics, promotions, daily reports, check-in tracking and org structure — one source of truth.</p><div class="tags"><span>Node.js</span><span>TypeScript</span><span>Next.js</span><span>MongoDB</span><span>BullMQ</span></div></div>
+          </div>
+        </article>
+        <article class="card" data-cat="ai hr" tabindex="0">
+          <div class="card-inner">
+            <div class="face-front"><span class="emoji">🤖</span><h3>Zigo — AI Chatbot</h3><p>An intelligent assistant answering complex questions about products, policies and internal processes.</p><span class="flip-hint">tap to flip ↻</span></div>
+            <div class="face-back"><p>A Retrieval-Augmented Generation pipeline — vector search over a knowledge base plus LLM generation — for accurate, context-aware answers at scale.</p><div class="tags"><span>RAG</span><span>OpenAI</span><span>Qdrant</span><span>Embeddings</span><span>TypeScript</span></div></div>
+          </div>
+        </article>
+        <article class="card" data-cat="hr scale" tabindex="0">
+          <div class="card-inner">
+            <div class="face-front"><span class="emoji">🚌</span><h3>Masir</h3><p>A smart transportation platform for Digikala personnel.</p><span class="flip-hint">tap to flip ↻</span></div>
+            <div class="face-back"><p>Location-aware station discovery, multi-route bus scheduling and real-time trips. A tuned route-optimization model substantially cut operational costs.</p><div class="tags"><span>Route Optimization</span><span>Geospatial</span><span>Next.js</span><span>Redis</span></div><a href="https://masir.digikala.com/" target="_blank" rel="noopener" class="link">Visit ↗</a></div>
+          </div>
+        </article>
+        <article class="card" data-cat="health" tabindex="0">
+          <div class="card-inner">
+            <div class="face-front"><span class="emoji">🩺</span><h3>Tritapp &amp; T-Learning</h3><p>Interconnected super apps for the medical community.</p><span class="flip-hint">tap to flip ↻</span></div>
+            <div class="face-back"><p>A social platform with feed and real-time chat, plus a full LMS with live webinars, courses, certifications and events.</p><div class="tags"><span>Node.js</span><span>Vue.js</span><span>ElasticSearch</span><span>WebRTC</span></div><a href="https://web.tritapp.net/" target="_blank" rel="noopener" class="link">Visit ↗</a></div>
+          </div>
+        </article>
+        <article class="card" data-cat="health" tabindex="0">
+          <div class="card-inner">
+            <div class="face-front"><span class="emoji">🧪</span><h3>Heoma</h3><p>A clinical simulation platform bridging medical education and real-world practice.</p><span class="flip-hint">tap to flip ↻</span></div>
+            <div class="face-back"><p>Interactive patient scenarios, diagnostic decisions, structured exams, case authoring and RBAC admin panel.</p><div class="tags"><span>Node.js</span><span>Vue.js</span><span>MongoDB</span><span>EdTech</span></div><a href="https://heoma.net/" target="_blank" rel="noopener" class="link">Visit ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <h2 class="title"><span class="hash">#</span> Character Stats</h2>
+      <p class="sub">Click a skill to equip it. Collect them all for a surprise. 🎁</p>
+      <div class="rpg reveal">
+        <div class="bar-row"><span>Leadership</span><div class="bar"><i style="--v:92%"></i></div><em>92</em></div>
+        <div class="bar-row"><span>Architecture</span><div class="bar"><i style="--v:90%"></i></div><em>90</em></div>
+        <div class="bar-row"><span>Backend</span><div class="bar"><i style="--v:95%"></i></div><em>95</em></div>
+        <div class="bar-row"><span>AI &amp; Automation</span><div class="bar"><i style="--v:85%"></i></div><em>85</em></div>
+        <div class="bar-row"><span>DevOps</span><div class="bar"><i style="--v:82%"></i></div><em>82</em></div>
+        <div class="bar-row"><span>Meeting Survival</span><div class="bar"><i style="--v:99%"></i></div><em>99</em></div>
+      </div>
+      <div class="skill-groups">
+        <div class="skill-group reveal"><h4>🧭 Leadership</h4><div class="skill-list"><button>Engineering Management</button><button>Team Development</button><button>Mentoring</button><button>Stakeholder Mgmt</button><button>Digital Transformation</button><button>Communication</button></div></div>
+        <div class="skill-group reveal"><h4>⚙️ Backend &amp; Languages</h4><div class="skill-list"><button>Node.js</button><button>TypeScript</button><button>JavaScript</button><button>PHP</button><button>Java</button><button>Python</button><button>C</button></div></div>
+        <div class="skill-group reveal"><h4>🧱 Frameworks &amp; Data</h4><div class="skill-list"><button>Fastify</button><button>Express</button><button>Spring Boot</button><button>Next.js</button><button>Vue</button><button>React</button><button>PostgreSQL</button><button>MongoDB</button><button>Redis</button><button>Qdrant</button></div></div>
+        <div class="skill-group reveal"><h4>🐳 DevOps &amp; Tools</h4><div class="skill-list"><button>Docker</button><button>Kubernetes</button><button>CI/CD</button><button>Jenkins</button><button>Linux</button><button>Git</button><button>Jest</button></div></div>
+        <div class="skill-group reveal"><h4>🤖 AI</h4><div class="skill-list"><button>RAG</button><button>Prompt Engineering</button><button>Embeddings</button><button>LLM Agents</button><button>Automation</button></div></div>
+      </div>
+      <p class="equipped mono">Equipped: <b id="equipCount">0</b> / <span id="equipTotal">0</span></p>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <h2 class="title"><span class="hash">#</span> Education</h2>
+      <div class="edu-grid">
+        <div class="edu reveal">
+          <span class="edu-emoji">🎓</span>
+          <h3>M.Sc. Software Architecture</h3>
+          <p class="where">Amirkabir University of Technology — Tehran Polytechnic · 2022 — 2024</p>
+          <p>Advanced software architecture, distributed systems and applied AI. Thesis: a deep learning-based NLP framework.</p>
+          <ul><li>GPA 17.5 / 20</li><li>Top 5 of incoming cohort</li><li>TA — Advanced OS &amp; Distributed Systems</li></ul>
+        </div>
+        <div class="edu reveal">
+          <span class="edu-emoji">📚</span>
+          <h3>B.Sc. Software Engineering</h3>
+          <p class="where">Kharazmi University · Tehran · 2017 — 2021</p>
+          <p>Computer science foundations, algorithms and software methodology. Many programming contests.</p>
+          <ul><li>GPA 16.99 / 20</li><li>Top 10 in Software Engineering</li><li>TA — Algorithms, SE, Testing, Analysis &amp; Design</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TERMINAL ============ -->
+    <section class="section" id="terminal">
+      <h2 class="title"><span class="hash">#</span> Talk to my Terminal</h2>
+      <p class="sub">Type <code>help</code>. Try <code>sudo hire erfan</code>. Or just hit the buttons.</p>
+      <div class="term reveal" id="term">
+        <div class="code-head"><span class="dots"><i></i><i></i><i></i></span><span class="mono">guest@erfan: ~</span></div>
+        <div class="term-body mono" id="termBody"></div>
+        <form class="term-input mono" id="termForm" autocomplete="off">
+          <label for="termIn">guest@erfan:~$</label>
+          <input id="termIn" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal command" />
+        </form>
+        <div class="term-quick">
+          <button data-cmd="whoami">whoami</button><button data-cmd="skills">skills</button><button data-cmd="joke">joke</button><button data-cmd="coffee">coffee</button><button data-cmd="sudo hire erfan">sudo hire erfan</button><button data-cmd="clear">clear</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GAME ============ -->
+    <section class="section" id="game">
+      <h2 class="title"><span class="hash">#</span> Production is on fire 🔥</h2>
+      <p class="sub">An Engineering Manager's daily life: squash as many bugs as you can in 15 seconds.</p>
+      <div class="game reveal" id="gameBox">
+        <div class="game-hud mono"><span>🐞 <b id="score">0</b></span><span>⏱ <b id="timer">15</b>s</span><span>🏆 best <b id="best">0</b></span></div>
+        <div class="game-field" id="field">
+          <button class="btn primary" id="startGame">Start on-call shift 📟</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <h2 class="title"><span class="hash">#</span> Let's Connect!</h2>
+      <p class="sub">Open to discussing engineering leadership, digital HR, AI projects — or just good coffee.</p>
+      <div class="contact-card reveal">
+        <button class="email" id="copyEmail">ce.erfanebrahimi@gmail.com <span>📋 copy</span></button>
+        <div class="contact-links">
+          <a class="btn ghost" href="https://www.linkedin.com/in/erfan-ebrahimi-162948186/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/theErfanEbrahimi" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn ghost" href="https://twitter.com/ir_erf" target="_blank" rel="noopener">X / Twitter</a>
+          <a class="btn primary" id="sayHi" href="mailto:ce.erfanebrahimi@gmail.com">Say hi 👋</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Erfan Ebrahimi · Built with plain HTML, CSS &amp; JS — zero frameworks were harmed.</p>
+    <p class="mono tiny">psst… try the Konami code ↑↑↓↓←→←→BA</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
